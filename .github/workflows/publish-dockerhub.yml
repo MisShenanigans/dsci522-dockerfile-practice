@@ -40,6 +40,6 @@ jobs:
       - name: Build the image
         run: docker build --tag "$IMAGE:latest" --tag "$IMAGE:sha-${GITHUB_SHA::7}" .
 
-      # 4. Upload both tags to Docker Hub 
+      # 4. Upload both tags to Docker Hub
       - name: Push the image
         run: docker push --all-tags "$IMAGE"
