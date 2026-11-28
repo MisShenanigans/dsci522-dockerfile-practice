@@ -7,7 +7,7 @@ FROM ubuntu:24.04
 # Copy the uv program into the image (0.13.7 pins uv's version)
 COPY --from=ghcr.io/astral-sh/uv:0.13.7 /uv /uvx /usr/local/bin/
 
-# Work in the /workspace folder inside the image
+# Work in the /workspace folder inside the image 
 WORKDIR /workspace
 
 # Put the packages in /opt/venv (not in a .venv folder in /workspace)
